@@ -1,0 +1,271 @@
+{
+ "idea": "Motorized small bench vise",
+ "date": "2026-12-26",
+ "competitors": [
+  "MakaGiC VS01",
+  "Quick-release vise",
+  "PanaVise",
+  "NevonProjects kit",
+  "DIY motor mods"
+ ],
+ "search": {
+  "threads_opened": 14,
+  "communities": 10,
+  "queries": 24,
+  "passes": 2
+ },
+ "needs": [
+  {
+   "id": "N1",
+   "need": "Open and close the jaws without slow cranking",
+   "idea": "core",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "claimed",
+    "Quick-release vise": "praised",
+    "PanaVise": "complained",
+    "NevonProjects kit": "claimed",
+    "DIY motor mods": "claimed"
+   },
+   "signals": [
+    {
+     "person": "u/kkambos",
+     "url": "https://reddit.com/r/arduino/comments/pimucs/the_vise_i_use_to_hold_pcbs_takes_forever_to/",
+     "date": "2021-09-05",
+     "community": "r/arduino",
+     "level": "built",
+     "quote": "It takes over 30 seconds of turning the knob to fully open or close the vice manually."
+    },
+    {
+     "person": "u/manchinha",
+     "url": "https://reddit.com/r/arduino/comments/pimucs/the_vise_i_use_to_hold_pcbs_takes_forever_to/",
+     "date": "2021-09-05",
+     "community": "r/arduino",
+     "level": "agreed",
+     "quote": "it hurts how much time it takes to open/close"
+    },
+    {
+     "person": "u/The-disgracist",
+     "url": "https://reddit.com/r/woodworking/comments/1hywbji/upgraded_to_a_9_quickrelease_wood_visegame/",
+     "date": "2025-01-11",
+     "community": "r/woodworking",
+     "level": "agreed",
+     "quote": "But my lawd does it take forever to unscrew."
+    },
+    {
+     "person": "u/Adolii",
+     "url": "https://reddit.com/r/woodworking/comments/1hywbji/upgraded_to_a_9_quickrelease_wood_visegame/",
+     "date": "2025-01-11",
+     "community": "r/woodworking",
+     "level": "paid",
+     "quote": "especially the quick release mechanism!"
+    },
+    {
+     "person": "u/TwinBladesCo",
+     "url": "https://reddit.com/r/BeginnerWoodWorking/comments/1ysm7hv/quick_release_vises/",
+     "date": "2026-12-24",
+     "community": "r/BeginnerWoodWorking",
+     "level": "paid",
+     "quote": "I would pay the extra 10% or so to have the feature."
+    },
+    {
+     "person": "u/danfay222",
+     "url": "https://reddit.com/r/BeginnerWoodWorking/comments/1ysm7hv/quick_release_vises/",
+     "date": "2026-12-24",
+     "community": "r/BeginnerWoodWorking",
+     "level": "paid",
+     "quote": "the most common use for me is actually to quickly move the jaws in or out"
+    },
+    {
+     "person": "u/passerbycmc",
+     "url": "https://reddit.com/r/BeginnerWoodWorking/comments/1ysm7hv/quick_release_vises/",
+     "date": "2026-12-24",
+     "community": "r/BeginnerWoodWorking",
+     "level": "paid",
+     "quote": "love it fast and easy to use"
+    }
+   ],
+   "against": [
+    {
+     "person": "u/oldtoolfool",
+     "url": "https://reddit.com/r/BeginnerWoodWorking/comments/1ysm7hv/quick_release_vises/",
+     "date": "2026-12-24",
+     "community": "r/BeginnerWoodWorking",
+     "level": "agreed",
+     "quote": "Not essential at all"
+    },
+    {
+     "person": "u/RedditRaven2",
+     "url": "https://reddit.com/r/woodworking/comments/1hywbji/upgraded_to_a_9_quickrelease_wood_visegame/",
+     "date": "2025-01-11",
+     "community": "r/woodworking",
+     "level": "agreed",
+     "quote": "The quick release doesn’t save as much time as you think btw"
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "need": "Start clamping while my hands are holding the work",
+   "idea": "core",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "claimed",
+    "Quick-release vise": "absent",
+    "PanaVise": "absent",
+    "NevonProjects kit": "absent",
+    "DIY motor mods": "absent"
+   },
+   "signals": [
+    {
+     "person": "sirdye26",
+     "url": "https://github.com/sirdye26/Motorized-Bench-Vise",
+     "date": "2026-03-31",
+     "community": "GitHub",
+     "level": "built",
+     "quote": "Most vises require the use of free hands to close or open the vise around the workpiece"
+    }
+   ],
+   "against": [
+    {
+     "person": "u/kkambos",
+     "url": "https://reddit.com/r/arduino/comments/pimucs/the_vise_i_use_to_hold_pcbs_takes_forever_to/",
+     "date": "2021-09-05",
+     "community": "r/arduino",
+     "level": "built",
+     "quote": "I would still have to hold the PCB/object in the correct spot and wait for the vise to clamp it."
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "need": "Have it stop by itself at the right grip",
+   "idea": "core",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "claimed",
+    "Quick-release vise": "absent",
+    "PanaVise": "absent",
+    "NevonProjects kit": "absent",
+    "DIY motor mods": "absent"
+   },
+   "signals": [
+    {
+     "person": "u/Epiphroni",
+     "url": "https://reddit.com/r/arduino/comments/pimucs/the_vise_i_use_to_hold_pcbs_takes_forever_to/",
+     "date": "2021-09-05",
+     "community": "r/arduino",
+     "level": "asked",
+     "quote": "the motor run until the vice is gripping the object, adjusting automatically"
+    }
+   ],
+   "against": [
+    {
+     "person": "u/kkambos",
+     "url": "https://reddit.com/r/arduino/comments/pimucs/the_vise_i_use_to_hold_pcbs_takes_forever_to/",
+     "date": "2021-09-05",
+     "community": "r/arduino",
+     "level": "built",
+     "quote": "it was just an extra layer of complexity for minimal \"gain\""
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "need": "Release the work without turning a handle",
+   "idea": "support",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "claimed",
+    "Quick-release vise": "absent",
+    "PanaVise": "absent",
+    "NevonProjects kit": "claimed",
+    "DIY motor mods": "claimed"
+   },
+   "signals": [
+    {
+     "person": "sirdye26",
+     "url": "https://github.com/sirdye26/Motorized-Bench-Vise",
+     "date": "2026-03-31",
+     "community": "GitHub",
+     "level": "built",
+     "quote": "Most vises require the use of free hands to close or open the vise around the workpiece"
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "N5",
+   "need": "Get this cheaply, using a small vise I already own",
+   "idea": "support",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "complained",
+    "Quick-release vise": "absent",
+    "PanaVise": "unknown",
+    "NevonProjects kit": "unknown",
+    "DIY motor mods": "claimed"
+   },
+   "signals": [
+    {
+     "person": "u/magz6678",
+     "url": "https://reddit.com/r/soldering/comments/1qp0ktv/built_my_own_pcb_holder_after_getting_frustrated/",
+     "date": "2026-01-28",
+     "community": "r/soldering",
+     "level": "asked",
+     "quote": "I was just going to buy a cheap one off AMZ so I wasn't planning on spending $60."
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "N6",
+   "need": "Return to a known jaw opening",
+   "idea": "support",
+   "searched": false,
+   "competitors": {},
+   "signals": [],
+   "against": []
+  },
+  {
+   "id": "N7",
+   "need": "Hold small work steady at any angle",
+   "idea": "none",
+   "searched": true,
+   "competitors": {
+    "MakaGiC VS01": "unknown",
+    "Quick-release vise": "unknown",
+    "PanaVise": "praised",
+    "NevonProjects kit": "unknown",
+    "DIY motor mods": "unknown"
+   },
+   "signals": [
+    {
+     "person": "u/circuitvalley",
+     "url": "https://reddit.com/r/soldering/comments/1qp0ktv/built_my_own_pcb_holder_after_getting_frustrated/",
+     "date": "2026-01-28",
+     "community": "r/soldering",
+     "level": "agreed",
+     "quote": "But for soldering you need arbitrary angles."
+    },
+    {
+     "person": "u/dietcoca_cola",
+     "url": "https://reddit.com/r/soldering/comments/1n0yxsi/can_someone_recommend_a_pcb_holder_like_this_but/",
+     "date": "2025-08-26",
+     "community": "r/soldering",
+     "level": "paid",
+     "quote": "part of what I love about this one is that the board can be rotated"
+    },
+    {
+     "person": "u/EmotionalEnd1575",
+     "url": "https://reddit.com/r/soldering/comments/1n0yxsi/can_someone_recommend_a_pcb_holder_like_this_but/",
+     "date": "2025-08-26",
+     "community": "r/soldering",
+     "level": "paid",
+     "quote": "This one has a quick release, many degrees of freedom"
+    }
+   ],
+   "against": []
+  }
+ ]
+}

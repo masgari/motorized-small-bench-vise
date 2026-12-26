@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="sans-serif" role="img" aria-labelledby="t"><title id="t">Needs shared by the idea, competitors and community</title>
+<rect width="640" height="560" fill="#ffffff"/>
+<circle cx="250" cy="210" r="150" fill="#1d4ed8" fill-opacity="0.08" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="390" cy="210" r="150" fill="#b45309" fill-opacity="0.08" stroke="#b45309" stroke-width="3"/>
+<circle cx="320" cy="345" r="150" fill="#15803d" fill-opacity="0.08" stroke="#15803d" stroke-width="3"/>
+<text x="150" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Your idea</text>
+<text x="490" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Competitors</text>
+<text x="320" y="535" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Community</text>
+<text x="170" y="160" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">0</text>
+<text x="170" y="178" text-anchor="middle" font-size="12" fill="#111111"></text>
+<text x="470" y="160" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">0</text>
+<text x="470" y="178" text-anchor="middle" font-size="12" fill="#111111"></text>
+<text x="320" y="465" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">0</text>
+<text x="320" y="483" text-anchor="middle" font-size="12" fill="#111111"></text>
+<text x="320" y="145" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">4</text>
+<text x="320" y="163" text-anchor="middle" font-size="12" fill="#111111">N2, N3, N4 +1</text>
+<text x="215" y="325" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">0</text>
+<text x="215" y="343" text-anchor="middle" font-size="12" fill="#111111"></text>
+<text x="425" y="325" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">1</text>
+<text x="425" y="343" text-anchor="middle" font-size="12" fill="#111111">N7</text>
+<text x="320" y="260" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">1</text>
+<text x="320" y="278" text-anchor="middle" font-size="12" fill="#111111">N1</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1090" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933">
+<title>Motorized mini vise, concept v1: side cutaway, wiring and button sequence</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+<pattern id="th" width="8" height="20" patternUnits="userSpaceOnUse"><rect width="8" height="20" fill="#d5dbe1"/><path d="M0 20L5 0" stroke="#66737f" stroke-width="1.5"/></pattern>
+<style>.h{font-size:16px;font-weight:bold}.t{font-weight:bold}.l{stroke:#52606d;stroke-width:1.2;fill:none}.m{fill:#c5ccd3;stroke:#3e4c59;stroke-width:2}.p{fill:none;stroke:#c2410c;stroke-width:2.5}.s{fill:none;stroke:#1d4ed8;stroke-width:2}.x{fill:#fff;stroke:#3e4c59;stroke-width:2}.c{text-anchor:middle}</style>
+</defs>
+<rect width="1600" height="1090" fill="#fff"/>
+<text x="40" y="48" font-size="26" font-weight="bold">Motorized mini vise: concept v1</text>
+<text x="40" y="74">Bolt-on motor pod for an existing small vise. Not to scale.</text>
+<path d="M960 100V790M40 805H1560" stroke="#cbd2d9" stroke-width="2"/>
+
+<!-- table and vise -->
+<rect x="600" y="540" width="330" height="50" fill="#ead7b7" stroke="#8d6b3f" stroke-width="2"/>
+<text x="850" y="571" class="c">Table</text>
+<path class="m" d="M530 500H920V540H580V680H690V710H530Z"/>
+<rect x="643" y="610" width="14" height="145" fill="url(#th)" stroke="#3e4c59"/>
+<rect x="628" y="591" width="44" height="18" rx="3" class="m"/>
+<rect x="610" y="755" width="80" height="12" rx="6" fill="#dc2626"/>
+<path class="m" d="M530 320H600V500H530Z"/>
+<path class="m" d="M770 320H850V500H770Z"/>
+<rect x="600" y="420" width="260" height="20" fill="url(#th)" stroke="#3e4c59"/>
+<rect x="600" y="290" width="170" height="105" fill="#f0c987" stroke="#8d6b3f" stroke-width="2"/>
+<text x="685" y="348" class="c">Workpiece</text>
+<!-- pod -->
+<rect x="320" y="310" width="198" height="300" rx="12" fill="#f1f5f9" stroke="#0f766e" stroke-width="4"/>
+<rect x="518" y="330" width="12" height="165" fill="#0f766e"/>
+<rect x="308" y="424" width="292" height="12" fill="#9aa5b1" stroke="#3e4c59"/>
+<rect x="270" y="392" width="38" height="76" rx="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="475" y="395" width="20" height="70" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="475" y="465" width="20" height="70" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="424" y="482" width="51" height="36" fill="#d6b25e" stroke="#3e4c59" stroke-width="2"/>
+<rect x="374" y="482" width="50" height="36" fill="#9aa5b1" stroke="#3e4c59" stroke-width="2"/>
+<rect x="362" y="478" width="12" height="44" fill="#15803d" stroke="#3e4c59"/>
+<rect x="338" y="302" width="64" height="12" fill="#111827"/>
+<rect x="336" y="330" width="100" height="10" fill="#15803d"/><path d="M345 314V330M395 314V330" class="l"/>
+<rect x="415" y="296" width="38" height="16" rx="4" fill="#15803d" stroke="#14532d"/>
+<rect x="465" y="296" width="38" height="16" rx="4" fill="#dc2626" stroke="#7f1d1d"/>
+<rect x="345" y="552" width="105" height="10" fill="#15803d"/>
+<rect x="314" y="574" width="30" height="16" rx="5" fill="#52606d"/>
+<path d="M314 582H285" stroke="#111827" stroke-width="6"/>
+
+<text x="336" y="358" font-size="12">ESP32 board</text><text x="352" y="580" font-size="12">Driver, INA219</text>
+<!-- labels -->
+<g class="l"><path d="M130 172V270L365 302M300 172V235L433 294M500 172V235L484 294M735 172V288M810 236V318"/>
+<path d="M235 420H268M235 505H360M235 580H283M485 652V537M524 495V622H556M724 652H659"/></g>
+<text x="40" y="122" class="t">1. Small screen</text><text x="40" y="141">Shows ready, touching,</text><text x="40" y="160">gripped and grip level</text>
+<text x="250" y="122" class="t">2. Close button</text><text x="250" y="141">Press: close to contact</text><text x="250" y="160">Press again: tighten</text>
+<text x="450" y="122" class="t">3. Open button</text><text x="450" y="141">Press: back off 3 mm</text><text x="450" y="160">Hold: open fully</text>
+<text x="650" y="122" class="t">4. Workpiece</text><text x="650" y="141">You hold it in place</text><text x="650" y="160">until the jaws touch</text>
+<text x="770" y="207" class="t">5. Your existing vise</text><text x="770" y="226">Jaws and screw unchanged</text>
+<text x="40" y="386" class="t">6. Hand knob</text><text x="40" y="405">Backup. Pull it out to</text><text x="40" y="424">free the gears, then turn</text>
+<text x="40" y="486" class="t">7. N20 gearmotor</text><text x="40" y="505">6 V, about 150:1, with</text><text x="40" y="524">encoder on the back</text>
+<text x="40" y="576" class="t">8. USB-C jack</text><text x="40" y="595">5 V, 2 A supply or better.</text><text x="40" y="614">The only cable</text>
+<text x="330" y="672" class="t">9. Gear pair, 1:1</text><text x="330" y="691">Motor sits beside the screw.</text><text x="330" y="710">Swap gears for more grip</text>
+<text x="730" y="656" class="t">11. Table clamp</text><text x="730" y="675">Already on the vise</text>
+<circle cx="570" cy="622" r="14" fill="#fff" stroke="#52606d"/><text x="570" y="627" class="c t">10</text>
+<text x="40" y="742" class="t">10. Mounting plate (green, between the pod and the front jaw)</text>
+<text x="40" y="761">Holds the pod to the front jaw, so the motor stays lined up</text>
+<text x="40" y="780">with the screw head even if that jaw moves.</text>
+
+<!-- electronics -->
+<text x="990" y="122" class="h">Electronics inside the pod</text>
+<path d="M1230 117H1260" class="p"/><text x="1267" y="122">5 V power</text><path d="M1360 117H1390" class="s"/><text x="1397" y="122">signal</text>
+<g class="x"><rect x="990" y="145" width="150" height="70" rx="6"/><rect x="1190" y="145" width="130" height="70" rx="6"/><rect x="1370" y="145" width="190" height="70" rx="6"/><rect x="1370" y="320" width="190" height="80" rx="6"/><rect x="1370" y="490" width="190" height="80" rx="6"/><rect x="990" y="320" width="210" height="250" rx="6"/><rect x="990" y="630" width="98" height="56" rx="6"/><rect x="1102" y="630" width="98" height="56" rx="6"/></g>
+<text x="1065" y="175" class="c t">USB-C jack</text><text x="1065" y="196" class="c">5 V in</text>
+<text x="1255" y="175" class="c t">Capacitor</text><text x="1255" y="196" class="c">470 µF, 5 V to GND</text>
+<text x="1465" y="175" class="c t">INA219</text><text x="1465" y="196" class="c">feels stiffness (current)</text>
+<text x="1465" y="355" class="c t">DRV8833 H-bridge</text><text x="1465" y="376" class="c">forward and reverse</text>
+<text x="1465" y="525" class="c t">N20 motor + encoder</text><text x="1465" y="546" class="c">turns the vise screw</text>
+<text x="1095" y="425" class="c t">ESP32-C3 SuperMini</text><text x="1095" y="446" class="c">with 0.42" OLED screen</text><text x="1095" y="474" class="c">Decides when to stop</text>
+<text x="1039" y="655" class="c t">Close</text><text x="1039" y="674" class="c">GPIO7</text><text x="1151" y="655" class="c t">Open</text><text x="1151" y="674" class="c">GPIO10</text>
+<g class="p" marker-end="url(#r)"><path d="M1140 180H1188"/><path d="M1320 180H1368"/><path d="M1035 215V318"/><path d="M1510 215V318"/><path d="M1465 400V488"/></g>
+<g class="s" marker-end="url(#b)"><path d="M1200 360H1368"/><path d="M1370 530H1202"/><path d="M1039 630V572"/><path d="M1151 630V572"/><path d="M1410 215V265H1150V318"/></g>
+<text x="1284" y="350" class="c">GPIO3, GPIO4</text><text x="1284" y="520" class="c">GPIO0, GPIO1</text><text x="1280" y="257" class="c">I2C: GPIO5, GPIO6</text>
+<text x="1230" y="640">All grounds connect together.</text><text x="1230" y="660">Encoder and INA219 logic: 3.3 V.</text><text x="1230" y="680">DRV8833 sleep pin: 3.3 V (on).</text>
+<text x="990" y="725">Bare USB-C jacks need two 5.1 kΩ resistors (CC1 and CC2 to GND).</text>
+<text x="990" y="745">When flashing through the ESP32's own port, unplug this one.</text>
+<text x="990" y="765">Pin numbers are a proposal. Check them against the exact board.</text>
+
+<!-- sequence -->
+<text x="40" y="838" class="h">How it works</text>
+<g class="x"><rect x="40" y="856" width="345" height="92" rx="6"/><rect x="432" y="856" width="345" height="92" rx="6"/><rect x="824" y="856" width="345" height="92" rx="6"/><rect x="1216" y="856" width="345" height="92" rx="6"/></g>
+<g class="l" stroke-width="2"><path d="M385 902H424M777 902H816"/></g><g fill="#52606d"><path d="M432 902l-10-5v10zM824 902l-10-5v10z"/></g>
+<text x="56" y="882" class="t">Press Close</text><text x="56" y="904">Jaws close at a low current limit.</text><text x="56" y="924">They stop when they touch the part.</text>
+<text x="448" y="882" class="t">Press Close again</text><text x="448" y="904">Tightens to the set grip, then the</text><text x="448" y="924">motor turns off. The screw holds.</text>
+<text x="840" y="882" class="t">Press Open</text><text x="840" y="904">Backs off about 3 mm, at a higher</text><text x="840" y="924">current limit so it can break free.</text>
+<text x="1232" y="882" class="t">Any press while moving</text><text x="1232" y="904">Stops the motor at once.</text><text x="1232" y="924">Your safety stop for fingers.</text>
+<text x="40" y="984" class="h">Still to check</text>
+<text x="40" y="1008">Screw diameter and pitch, how the handle comes off, and where the front jaw can take two mounting screws.</text>
+<text x="40" y="1030">Estimated grip: about 7 kgf (M8 x 1.25 screw assumed). Good for PCBs and light crafts, not for sawing or filing.</text>
+<text x="40" y="1052">Left out of v1: infrared sensor, phone app and voice control.</text>
+</svg>
