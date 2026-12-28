@@ -17,6 +17,8 @@ No nested `AGENTS.md` files yet, so this file covers every folder.
 | `*.png` | reference photos | The AliExpress vise. The one with dimensions is the source for sizes |
 | `README.md` | `docs` | Public front page. Keep it in step with concept v3 |
 | `docs/research/` | `docs` | Prior-art research (`report.md`), scores and Venn diagram |
+| `docs/pricing/` | `docs` | Parts cost and selling price estimate |
+| `docs/grippy/` | `docs` | Later direction: voice-controlled helping hand |
 | `docs/motorized-bench-vise/` | `docs` | Drawings. `concept-v1.svg` is the first sketch |
 | `docs/motorized-bench-vise/concept-v2/` | `docs` | Older concept with a taller pod. Kept for comparison |
 | `docs/motorized-bench-vise/concept-v3/` | `docs` | Current concept. `draw.py` generates every SVG there |

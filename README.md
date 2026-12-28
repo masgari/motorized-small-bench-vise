@@ -70,6 +70,10 @@ Read the [full report](docs/research/report.md), the [scores](docs/research/scor
 2. Measure the screw head, the handle hole and the width of the column. The drawings scale most vise sizes from a [seller's photo](aliexpress-small-bench-vise-with-dimentions.png), and the widths are guesses.
 3. Test the motor, gears and current sensing on the real screw before printing the full pod.
 
+## Later: Grippy
+
+A voice-controlled helping hand that knows the project and its parts. See [the Grippy scenario and who might use it](docs/grippy/grippy.md) and the [cost and price estimate](docs/pricing/pricing.md) for the plain motor kit.
+
 ## Files
 
 | Path | Contents |
