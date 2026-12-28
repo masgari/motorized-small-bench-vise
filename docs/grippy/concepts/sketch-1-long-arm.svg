@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#1f2933">
+<rect width="900" height="680" fill="#fff"/>
+<text x="30" y="40" font-size="24" font-weight="bold">Grippy: rough idea</text>
+<!-- plate -->
+<path d="M170 540v34a250 72 0 0 0 500 0v-34z" fill="#27313a"/><ellipse cx="420" cy="540" rx="250" ry="72" fill="#3e4c59"/>
+<!-- turntable -->
+<path d="M340 512v18a135 38 0 0 0 270 0v-18z" fill="#1f7a70"/><ellipse cx="475" cy="512" rx="135" ry="38" fill="#33a394"/>
+<!-- post and tilt joint -->
+<path d="M448 512v-112h54v112a27 9 0 0 1-54 0z" fill="#2a8c80"/>
+<!-- arm at 45 degrees -->
+<path d="M475 392L610 257" stroke="#33a394" stroke-width="46" stroke-linecap="round"/>
+<circle cx="475" cy="392" r="35" fill="#c9342b"/><circle cx="475" cy="392" r="12" fill="#27313a"/>
+<!-- hand: motor housing, jaws -->
+<g transform="translate(625 242) rotate(-45)">
+<rect x="-28" y="-44" width="96" height="88" rx="14" fill="#1f7a70"/>
+<path d="M62 -34L150 -40L176 -24L170 -14L142 -22L66 -10z" fill="#9aa5b1" stroke="#52606d" stroke-width="2"/>
+<path d="M62 34L150 40L176 24L170 14L142 22L66 10z" fill="#9aa5b1" stroke="#52606d" stroke-width="2"/>
+<rect x="146" y="-24" width="30" height="10" rx="4" fill="#d97b29"/><rect x="146" y="14" width="30" height="10" rx="4" fill="#d97b29"/>
+<path d="M161 -12V12" stroke="#c9342b" stroke-width="2.5" stroke-dasharray="4 4"/>
+<circle cx="62" cy="-20" r="6" fill="#27313a"/><circle cx="62" cy="20" r="6" fill="#27313a"/>
+</g>
+<!-- front control wedge on fixed plate -->
+<path d="M225 548L355 565V590L225 573z" fill="#155e56"/><path d="M225 548L250 525L380 542L355 565z" fill="#2a8c80"/>
+<ellipse cx="270" cy="542" rx="15" ry="9" fill="#2f9e57"/><ellipse cx="312" cy="548" rx="15" ry="9" fill="#c9342b"/><ellipse cx="349" cy="553" rx="9" ry="6" fill="#4c8dff"/>
+<!-- turn arrow -->
+<path d="M625 535a150 44 0 0 1-70 30" fill="none" stroke="#1f2933" stroke-width="2.5"/><path d="M552 566l17-13 3 15z"/>
+<!-- labels -->
+<g stroke="#52606d" stroke-width="1.2" fill="none"><path d="M620 112L727 165"/><path d="M255 245L440 388"/><path d="M180 445L268 535"/><path d="M745 420L600 515"/><path d="M790 270L690 230"/></g>
+<g>
+<text x="420" y="88" font-weight="bold">Soft jaws with a beam</text><text x="420" y="108">Put a part in, they close</text>
+<text x="70" y="218" font-weight="bold">Tilt joint</text><text x="70" y="238">Set by hand</text>
+<text x="40" y="412" font-weight="bold">Grip, Release, light</text><text x="40" y="432">On the fixed plate</text>
+<text x="700" y="405" font-weight="bold">Turntable</text><text x="700" y="425">Turn by hand</text>
+<text x="740" y="295" font-weight="bold">Motor inside</text><text x="740" y="315">N20 worm</text>
+<text x="330" y="665">Weighted plate, about 120 mm across</text>
+</g></svg>

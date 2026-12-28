@@ -16,6 +16,8 @@ I bought a device called Grippy, and it takes voice commands. I turn it on and s
 
 The motorized vise is a partial answer to what people ask for. It can be one of several "hands". The smart one opens and closes on request and knows what it is holding.
 
+First sketches of a small Grippy hand are in [concepts/notes.md](concepts/notes.md).
+
 ## Who needs a helping hand
 
 People who work with small parts and keep swapping them, and anyone who wants a third hand. On 28 December 2026 we searched seven subreddits. We read post titles and openings only, not the comments.
